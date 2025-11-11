@@ -6,17 +6,16 @@ import { Header } from './components/Header';
 import { ModeSelector } from './components/ModeSelector';
 import { DeviceManager } from './components/DeviceManager';
 import { RequestHistory } from './components/RequestHistory';
-import { NormalCodeGenerator } from './components/NormalCodeGenerator'
 import { EmergencyCodeGenerator } from './components/EmergencyCodeGenerator';
+import { NormalCodeGenerator } from './components/NormalCodeGenerator';
 import { CodeValidator } from './components/CodeValidator';
 import { ReferenceNumberTester } from './components/ReferenceNumberTester';
 import { DevicesMapView } from './components/DevicesMapView';
 import { OperatorSessionHistory } from './components/OperatorSessionHistory';
-import { UserSession, ROLE_PERMISSIONS, UserRole, RolePermissions } from './types/supabase';
-import { OperatorManager } from './components/OperatorManager'
+import { OperatorManager } from './components/OperatorManager';
 import { CompanyManager } from './components/CompanyManager';
 import { WorkOrderManager } from './components/WorkOrderManager';
-//import { DatabaseManager } from './components/DatabaseManager';
+import { UserSession, ROLE_PERMISSIONS, UserRole, RolePermissions } from './types/supabase';
 import { authService } from './utils/supabase';
 
 function App() {
