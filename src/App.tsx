@@ -6,7 +6,7 @@ import { Header } from './components/Header';
 import { ModeSelector } from './components/ModeSelector';
 import { DeviceManager } from './components/DeviceManager';
 import { RequestHistory } from './components/RequestHistory';
-import { NormalCodeGenerator } from './components/NormalCodeGenerator';
+import { NormalCodeGenerator } from './components/NormalCodeGenerator'
 import { EmergencyCodeGenerator } from './components/EmergencyCodeGenerator';
 import { CodeValidator } from './components/CodeValidator';
 import { ReferenceNumberTester } from './components/ReferenceNumberTester';
