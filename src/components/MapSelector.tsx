@@ -70,7 +70,7 @@ export const MapSelector: React.FC<MapSelectorProps> = ({
   };
 
   // Default center (Madrid, Spain)
-  const defaultCenter: [number, number] = [40.4168, -3.7038];
+  const defaultCenter: [number, number] = [4.7109, -74.0721];
   const center: [number, number] = position ? [position.lat, position.lng] : defaultCenter;
 
   return (
