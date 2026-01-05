@@ -27,3 +27,5 @@ dist-ssr
 src/utils
 src/components/NormalCodeGenerator.tsx
 src/components/EmergencyCodeGenerator.tsx
+# Local Netlify folder
+.netlify

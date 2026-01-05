@@ -623,7 +623,7 @@ export const DeviceManager: React.FC<DeviceManagerProps> = ({
               {editingDevice?.device_id === device.device_id ? (
                 <div className="space-y-3">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                    {/* Device ID Field - Now Editable */}
+                    {/* Device ID Field  */}
                     <div>
                       <label className="block text-sm font-medium text-gray-700 mb-1">
                         ID del Dispositivo *
