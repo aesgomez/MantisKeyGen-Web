@@ -45,12 +45,18 @@ export const LoginForm: React.FC<LoginFormProps> = ({ onLogin }) => {
       setError('Por favor ingrese usuario y contraseña');
       return;
     }
+    
 
     setLoading(true);
     setError(null);
     setSuccess(null);
 
     try {
+      console.log('🔐 Intentando login con:', {
+      username: credentials.username,
+      password: credentials.password,
+      passwordLength: credentials.password.length
+    });
       const session = await authService.login(credentials);
       setSuccess('¡Login exitoso!');
       setTimeout(() => {

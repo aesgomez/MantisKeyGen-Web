@@ -723,7 +723,7 @@ export const CompanyManager: React.FC<CompanyManagerProps> = ({ currentUser }) =
                   >
                     <Edit3 className="h-4 w-4" />
                   </button>
-                  {/* AÑADE ESTE BOTÓN DE ELIMINAR */}
+                  {/*  BOTÓN DE ELIMINAR */}
                   {/* <button
                     onClick={() => handleDeleteCompany(company)}
                     disabled={editingCompany?.id === company.id}
@@ -740,7 +740,7 @@ export const CompanyManager: React.FC<CompanyManagerProps> = ({ currentUser }) =
             </div>
           ))
         )}
-      </div> {/* CIERRA EL DIV DE LA LISTA AQUÍ */}
+      </div> 
 
       {/* Delete Confirmation Modal with Stats - FUERA de la lista */}
       {deleteConfirm && deletingCompany && companyStats && (
